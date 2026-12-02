@@ -2,4 +2,4 @@
 
 App d'exemple de [cairnix](https://cairnix.cloud) : se construit et se déploie sans aucune configuration (elle écoute sur `$PORT`).
 
-Dernier essai de build : 2026-12-02T08:59:34Z
+Dernier essai de build : 2026-12-02T20:57:08Z
